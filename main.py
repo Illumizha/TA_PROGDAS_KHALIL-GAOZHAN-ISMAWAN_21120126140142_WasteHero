@@ -18,10 +18,11 @@ CREAM = "#E9E4C9"
 COKLAT = "#70452B"
 MERAH = "#C75B4A"
 
-# Lokasi folder gambar dan font
+# Lokasi folder gambar dan font (assets satu folder dengan main.py)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-IMAGE_DIR = os.path.join(BASE_DIR, "..", "assets", "image")
-FILE_FONT = os.path.join(BASE_DIR, "..", "assets", "font", "PressStart2P-Regular.ttf")
+ASSET_DIR = os.path.join(BASE_DIR, "assets")
+IMAGE_DIR = os.path.join(ASSET_DIR, "image")
+FILE_FONT = os.path.join(ASSET_DIR, "font", "PressStart2P-Regular.ttf")
 
 # Pakai font pixel kalau filenya ada, kalau tidak pakai Courier New
 FONT = "Courier New"
