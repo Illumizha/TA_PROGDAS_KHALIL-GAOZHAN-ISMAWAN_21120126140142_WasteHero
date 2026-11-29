@@ -4,7 +4,7 @@ Game edukasi berbasis Python dan Tkinter untuk mengenalkan pemilahan sampah ruma
 ## Preview
 
 ### Main Menu
-![Waste Hero Main Menu](screenshots/main-menu.png)
+![Waste Hero Main Menu](screenshots/mainmenu.png)
 
 ### Gameplay
 ![Waste Hero Gameplay](screenshots/gameplay.png)
