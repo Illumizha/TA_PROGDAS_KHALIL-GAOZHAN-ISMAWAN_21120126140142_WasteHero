@@ -48,7 +48,7 @@ daftar_sampah = [
 daftar_tong = [
     ("organik", "ORGANIK", "#57965A", "#3E7B47", 110),
     ("daur ulang", "DAUR ULANG", "#D9B94F", "#B08F2F", 500),
-    ("residu", "RESIDU", "#C75B4A", "#9A3F32", 890)
+    ("residu", "RESIDU", "#70452B", "#9A3F32", 890)
 ]
 
 # ---------- Window dan canvas ----------
@@ -64,7 +64,7 @@ canvas.pack()
 gambar_sampah = {}
 for nama, jenis, file in daftar_sampah:
     gambar = Image.open(os.path.join(IMAGE_DIR, file)).convert("RGBA")
-    gambar = gambar.resize((128, 128), Image.Resampling.NEAREST)
+    gambar = gambar.resize((128, 128), Image.Resampling.NEAREST) 
     gambar_sampah[nama] = ImageTk.PhotoImage(gambar)
 
 # ---------- Variabel permainan ----------
